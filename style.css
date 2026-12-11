@@ -1,0 +1,238 @@
+
+
+*{
+    box-sizing: border-box;
+}
+.main{
+    background-color: rgb(240, 240, 240);
+}
+.container{
+    width:1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+
+}
+.main .container .header {
+    text-align: center;
+    background-color:#163a87;
+    border-radius: 12px;
+    padding-top: 10px;
+    padding-bottom: 40px;
+}
+.main .container .header h1{
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main .container .header p {
+    font-size: 20px;
+    color: #43b9e8;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main .container .header .links{
+    margin-top: 80px;
+}
+
+    .main .container .header .links .btn{
+        text-decoration: none;
+        color: #fff;
+        font-size: 20px;
+        padding: 8px 17px;
+    background-color: rgb(255 ,255 ,255,0.12);
+        border-radius: 20px;
+       display:inline-block;
+       margin: 0 10px;
+       font-weight: 600;
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    }
+    .container .about{
+        background-color: #fff;
+        padding: 0 14px;
+        border-radius: 8px;
+    }
+    .container .about h2{
+        font-size: 30px;
+        color: #07286e;
+        margin-bottom: 20px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .container .about span{
+        color: #07286e  ;
+    }
+    .container .about .img{
+        float: left;
+        margin-right: 20px;
+        width:20%;
+    }
+    .container .about img{
+        width: 100%;
+
+    }
+    .container .about p{
+        font-size: 18px;
+        color: #666;
+    }
+    .container .about .main-btn{
+        text-decoration: none;
+        font-size: 20px;
+        padding: 10px 20px;
+        background-color:#163a87;
+        color: white;
+        border-radius: 8px;
+        display:inline-block;
+        margin-top: 22px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .clear{
+        clear:both;
+    }
+    .container .skills{
+        margin-top: 50px;
+        margin-bottom: 50px;
+        background-color: #fff;
+        padding: 8px 14px;
+        border-radius: 9px;
+        height: 360px;
+    }
+     .border{
+        background-color: #07286e;
+        margin-bottom: 30px;
+        border: solid 2px #07286e;
+        border-radius: 3px;
+    }
+    .container .skills h2{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .container .skills .cards{
+        background-color: #fff;
+        margin-top: 50px;
+    }
+    .container .skills .card{
+        float: left;
+        width: 24%;
+        text-align: center;
+        padding: 20px 0;
+        background-color: rgb(229, 246, 244);
+        border-radius: 8px;
+        border: solid 1px #07286e;
+        margin: 0 5px;
+    }
+    .container .skills .card h3{
+        font-size: 20px;
+        color: #07286e;
+        margin-bottom: 10px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .container .skills .card p{
+        font-size: 14px;
+        color: #666;
+    }
+    .main .container .experince{
+        margin-top: 50px;
+        margin-bottom: 50px;
+        background-color: #fff;
+        padding: 8px 12px;
+        border-radius: 10px;
+        padding-bottom: 50px;
+    }
+    .container .experince h2{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .experince  .section-one{
+        border: solid 1px #07286e;
+        border-radius: 8px;
+        padding: 5px 12px;
+        margin-bottom: 60px;
+        
+    }
+   .experince .section-one .logoone img{
+        float: left;
+        margin-right: 40px;
+
+     }
+.experince .section-one p{
+    font-size: 18px;
+    color: #322f2f;
+}
+.experince .section-one span{
+    font-size: 18px;
+    color: #07286e;
+}
+
+.experince .section-two{
+    border: solid 1px #07286e;
+    padding: 4px 14px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+.experince .section-two .logotwo img{
+    float: left;
+    margin-right: 40px;
+
+ }
+ .experince .section-two p{
+    font-size: 18px;
+    color: #322f2f;}
+    .experince .section-two span{
+        font-size: 18px;
+        color: #07286e;
+    }
+.container .contact{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    background-color: #163a87;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+.container .contact .alternative{
+        border: solid 2px #fff;
+}
+.container .contact h2{
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container .contact p{
+    font-size: 18px;
+    color: #43b9e8;
+}
+.container .contact  .social-media{
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+.container .contact  .social-media  a{
+    text-decoration: none;
+    font-size: 20px;
+    padding: 6px 10px;
+    background-color: rgb(255 ,255 ,255,0.12);
+    color: white;
+    font-weight: 600;
+    margin: 0 10px;
+    border-radius: 10px;
+    display:inline-block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.container .footer{
+    margin: 40px 0;
+    background-color: #050f24;
+    padding: 20px 0;
+    text-align: center;
+    border-radius: 10px;
+}
+.container .footer p{
+    font-size: 18px;
+    color: white;
+}
+.container .footer span{
+    color: #0e6d93;
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
